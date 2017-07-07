@@ -33,7 +33,7 @@ apply plugin: 'com.google.gms.google-services'
 
 It is important that this is at the very end of the file.
 
-#### Step 3. Add your Server key to Intercom for Android settings
+#### Step 3. Add your Server key to Vernacular.ai console for Android Platform
 Finally, click the settings cog and select ‘**Project settings**’, then ‘**Cloud Messaging**’ and copy your Server key.
 ![Get Server Key Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img005.png)
 
