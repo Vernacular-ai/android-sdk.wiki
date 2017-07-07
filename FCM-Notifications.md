@@ -3,20 +3,20 @@ If you already have a Firebase project with notifications enabled you can skip t
 
 Give the project a name and click ‘Create Project’.
 
-![Getting Started Image]()
+![Getting Started Image](https://github.com/Vernacular-ai/android-sdk/tree/dev/wiki_images/img001.png)
 
 Once your project is set up, scroll down and select ‘**Get started**’ on the ‘**Notifications**’ card.
 
-![Notification Card Image]()
+![Notification Card Image](https://github.com/Vernacular-ai/android-sdk/tree/dev/wiki_images/img002.png)
 
 Enter your app’s package name and click ‘Add App’.
 
-![Add app Image]()
+![Add app Image](https://github.com/Vernacular-ai/android-sdk/tree/dev/wiki_images/img003.png)
 
 #### Step 2. Setup client to receive push
 Your google-services.json should automatically download. You’ll need to move that into the same directory as your application level build.gradle.
 
-![Google services json add Image]()
+![Google services json add Image](https://github.com/Vernacular-ai/android-sdk/tree/dev/wiki_images/img004.png)
 
 In your apps **build.gradle** you will need to add the following lines to your dependencies:
 
@@ -32,3 +32,9 @@ apply plugin: 'com.google.gms.google-services'
 ```
 
 It is important that this is at the very end of the file.
+
+#### Step 3. Add your Server key to Intercom for Android settings
+Finally, click the settings cog and select ‘**Project settings**’, then ‘**Cloud Messaging**’ and copy your Server key.
+![Get Server Key Image](https://github.com/Vernacular-ai/android-sdk/tree/dev/wiki_images/img005.png)
+
+Open your Vernacular.ai bot settings on [Api Console](https://console.vernacular.ai) and save your Server API key.
