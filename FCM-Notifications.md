@@ -27,7 +27,8 @@ dependencies {
 }
 ```
 At the bottom of your build.gradle you must add:
-
-> apply plugin: 'com.google.gms.google-services'
+```
+apply plugin: 'com.google.gms.google-services'
+```
 
 It is important that this is at the very end of the file.
