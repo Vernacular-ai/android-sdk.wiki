@@ -1,6 +1,6 @@
 ### Installation
 
-This library is hosted on [bintray](https://bintray.com/axay/maven/chat-sdk/0.1.0) and available on jcenter
+This library is hosted on [bintray](https://bintray.com/axay/maven/chat-sdk/0.2.1) and available on jcenter
 
     repositories {
         jcenter()
@@ -9,14 +9,14 @@ This library is hosted on [bintray](https://bintray.com/axay/maven/chat-sdk/0.1.
 
 Add this dependency to your build.gradle file :
 
-    compile 'ai.vernacular:chat-sdk:0.1.8'
+    compile 'ai.vernacular:chat-sdk:0.2.1'
 
 Or if you are using maven :
 ```xml
 <dependency>
   <groupId>ai.vernacular</groupId>
   <artifactId>chat-sdk</artifactId>
-  <version>0.1.4</version>
+  <version>0.2.1</version>
   <type>pom</type>
 </dependency>
 ```
@@ -64,7 +64,7 @@ VernacularChatActivity.start(this, "chat_activity_title");
 
 If you have the basic attributes of the user, you can customize how they are visible in your dashboard
 ```java
-User user = new User(this)
+User user = User.init(this)
              .setUserId("unique_user_id")
              .setFirstName("Jane")
              .setLastName("Doe");
@@ -80,6 +80,28 @@ And finally call login before starting the activity,
 ```java
 VernacularSdk.login(user);
 ```
+
+#### [Optional] Add FCM Notifications
+
+**Replace** the dependency in build.gradle with fcm one :
+
+    compile 'ai.vernacular:chat-sdk-fcm:0.2.1'
+    compile 'com.google.firebase:firebase-messaging:11.0.2'
+
+Or if you are using maven :
+```xml
+<dependency>
+  <groupId>ai.vernacular</groupId>
+  <artifactId>chat-sdk-fcm</artifactId>
+  <version>0.2.1</version>
+  <type>pom</type>
+</dependency>
+```
+At the bottom of your build.gradle you must add:
+
+`apply plugin: 'com.google.gms.google-services'`
+
+To get firebase console server key follow the instructions on [this](https://github.com/Vernacular-ai/android-sdk/wiki/FCM-Notifications) page.
 
 #### [Optional] Theme VernacularChatActivity
 
