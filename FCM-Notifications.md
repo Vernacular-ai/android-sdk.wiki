@@ -48,3 +48,35 @@ If you want to add a custom icon for your notifications, just add an image named
 /res/drawable-hdpi/vai_push_icon.png
 /res/drawable-mdpi/vai_push_icon.png
 ```
+### [Optional] Step 5. Using Vernacular FCM Sdk with other FCM setups
+This only applies to applications that also use FCM for their own content, or use a third party service for FCM. You’ll need to update your **FirebaseInstanceIdService** and **FirebaseMessagingService**.
+
+You should have a class that extends FirebaseInstanceIdService. That service is where you get the device token to send to your backend to register for push. To register for Vernacular Sdk notifications set up your FirebaseInstanceIdService like this:
+
+```java
+private VernacularPushClient vernacularPushClient = new VernacularPushClient();
+
+@Override public void onTokenRefresh() {
+    String refreshedToken = FirebaseInstanceId.getInstance().getToken();
+    
+    // SEND TOKEN TO OUR CLIENT
+    vernacularPushClient.onTokenRefresh(refreshedToken);
+
+    //DO YOUR LOGIC HERE
+}
+```
+
+You should have a class that extends FirebaseMessagingService. To allow us to listen for our messages set up your FirebaseMessagingService like this:
+
+```java
+private VernacularPushClient vernacularPushClient = new VernacularPushClient();
+
+public void onMessageReceived(RemoteMessage remoteMessage) {
+    Map message = remoteMessage.getData();
+    if (vernacularPushClient.isVernacularMessage(message)) {
+        vernacularPushClient.onMessageReceived(getApplication(), message);
+    } else {
+        //DO YOUR LOGIC HERE
+    }
+}
+```
