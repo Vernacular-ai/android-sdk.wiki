@@ -18,11 +18,11 @@ Your google-services.json should automatically download. You’ll need to move t
 
 ![Google services json add Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img004.png)
 
-In your apps **build.gradle** you will need to add the following lines to your dependencies:
+In your apps **build.gradle** you will need to add the following lines to your dependencies (always add the latest version from jcenter):
 
 ```
 dependencies {
-    compile 'ai.vernacular:chat-sdk-fcm:0.2.1'
+    compile 'ai.vernacular:chat-sdk-fcm:0.2.5'
     compile 'com.google.firebase:firebase-messaging:11.0.2'
 }
 ```
