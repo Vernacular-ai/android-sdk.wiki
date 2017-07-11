@@ -9,14 +9,14 @@ This library is hosted on [bintray](https://bintray.com/axay/maven/chat-sdk/0.2.
 
 Add this dependency to your build.gradle file :
 
-    compile 'ai.vernacular:chat-sdk:0.2.1'
+    compile 'ai.vernacular:chat-sdk:0.2.5'
 
 Or if you are using maven :
 ```xml
 <dependency>
   <groupId>ai.vernacular</groupId>
   <artifactId>chat-sdk</artifactId>
-  <version>0.2.1</version>
+  <version>0.2.5</version>
   <type>pom</type>
 </dependency>
 ```
@@ -85,7 +85,7 @@ VernacularSdk.login(user);
 
 **Replace** the dependency in build.gradle with fcm one :
 
-    compile 'ai.vernacular:chat-sdk-fcm:0.2.1'
+    compile 'ai.vernacular:chat-sdk-fcm:0.2.5'
     compile 'com.google.firebase:firebase-messaging:11.0.2'
 
 Or if you are using maven :
