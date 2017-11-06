@@ -3,26 +3,26 @@ Go to the [FCM Console](https://console.firebase.google.com/?pli=1) and create a
 
 Give the project a name and click ‘Create Project’.
 
-![Getting Started Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img001.png)
+![Getting Started Image](https://github.com/Vernacular-ai/android-sdk/blob/master/wiki_images/img001.png)
 
 Once your project is set up, scroll down and select ‘**Get started**’ on the ‘**Notifications**’ card.
 
-![Notification Card Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img002.png)
+![Notification Card Image](https://github.com/Vernacular-ai/android-sdk/blob/master/wiki_images/img002.png)
 
 Enter your app’s package name and click ‘Add App’.
 
-![Add app Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img003.png)
+![Add app Image](https://github.com/Vernacular-ai/android-sdk/blob/master/wiki_images/img003.png)
 
 ### Step 2. Setup client to receive push
 Your google-services.json should automatically download. You’ll need to move that into the same directory as your application level build.gradle.
 
-![Google services json add Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img004.png)
+![Google services json add Image](https://github.com/Vernacular-ai/android-sdk/blob/master/wiki_images/img004.png)
 
 In your apps **build.gradle** you will need to add the following lines to your dependencies (always add the latest version from jcenter):
 
 ```
 dependencies {
-    compile 'ai.vernacular:chat-sdk-fcm:0.2.5'
+    compile 'ai.vernacular:chat-sdk-fcm:0.4.0'
     compile 'com.google.firebase:firebase-messaging:11.0.2'
 }
 ```
@@ -35,7 +35,7 @@ It is important that this is at the very end of the file.
 
 ### Step 3. Add your Server key to Vernacular.ai console for Android Platform
 Finally, click the settings cog and select ‘**Project settings**’, then ‘**Cloud Messaging**’ and copy your Server key.
-![Get Server Key Image](https://github.com/Vernacular-ai/android-sdk/blob/dev/wiki_images/img005.png)
+![Get Server Key Image](https://github.com/Vernacular-ai/android-sdk/blob/master/wiki_images/img005.png)
 
 Open your Vernacular.ai bot settings on [Api Console](https://console.vernacular.ai) and save your Server API key.
 
@@ -48,10 +48,10 @@ If you want to add a custom icon for your notifications, just add an image named
 /res/drawable-hdpi/vai_push_icon.png
 /res/drawable-mdpi/vai_push_icon.png
 ```
-### [Optional] Step 5. Using Vernacular FCM Sdk with other FCM setups
-This only applies to applications that also use FCM for their own content, or use a third party service for FCM. You’ll need to update your **FirebaseInstanceIdService** and **FirebaseMessagingService**.
+### [Optional] Step 5. Using Vernacular FCM SDK with other FCM setups
+This only applies to applications that also use FCM for their own content, or use a third-party service for FCM. You’ll need to update your **FirebaseInstanceIdService** and **FirebaseMessagingService**.
 
-You should have a class that extends FirebaseInstanceIdService. That service is where you get the device token to send to your backend to register for push. To register for Vernacular Sdk notifications set up your FirebaseInstanceIdService like this:
+You should have a class that extends FirebaseInstanceIdService. That service is where you get the device token to send to your backend to register for the push. To register for Vernacular SDK notifications set up your FirebaseInstanceIdService like this:
 
 ```java
 private VernacularPushClient vernacularPushClient = new VernacularPushClient();
