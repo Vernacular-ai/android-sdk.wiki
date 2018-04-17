@@ -22,7 +22,7 @@ In your apps **build.gradle** you will need to add the following lines to your d
 
 ```
 dependencies {
-    compile 'ai.vernacular:chat-sdk-fcm:0.4.1'
+    compile 'ai.vernacular:chat-sdk-fcm:0.4.2'
     compile 'com.google.firebase:firebase-messaging:11.0.2'
 }
 ```
